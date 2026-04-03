@@ -38,8 +38,8 @@ The documentation evolves with each milestone — pages are considered finalized
 | [DC1](DC1) | Primary Domain Controller (ADDS + DNS) | 172.16.1.12 |
 | [DC2](DC2) | Redundant Domain Controller (ADDS + DNS) | 172.16.1.13 |
 | [MGMT1](MGMT1) | Management Server (Server 2019 GUI, RSAT) | 172.16.1.14 |
-| [DFS1](DFS1) | DFS Namespace Server (roaming profiles) | TBD |
-| [DFS2](DFS2) | DFS Replication Target | TBD |
+| DFS1 | DFS Namespace Server (roaming profiles) | TBD |
+| DFS2 | DFS Replication Target | TBD |
 | [WS1](WS1) | Domain Workstation (Windows 10) | DHCP |
 | [WS2](WS2) | Domain Workstation (Windows 10) | DHCP |
 
@@ -47,11 +47,11 @@ The documentation evolves with each milestone — pages are considered finalized
 
 | Page | Role | IP |
 |------|------|----|
-| [DHCP1](DHCP1) | Primary DHCP Server (Rocky Linux) | 172.16.1.10 |
-| [DHCP2](DHCP2) | Failover DHCP Server (Rocky Linux) | 172.16.1.11 |
-| [MGMT2](MGMT2) | Ansible Controller (Ubuntu) | TBD |
-| [Docker](Docker) | Container Host — CMS Application (Ubuntu) | 172.16.1.5 |
-| [Util](Util) | Domain-Joined Utility Server (Rocky Linux) | 172.16.1.15 |
+| DHCP1 | Primary DHCP Server (Rocky Linux) | 172.16.1.10 |
+| DHCP2 | Failover DHCP Server (Rocky Linux) | 172.16.1.11 |
+| MGMT2 | Ansible Controller (Ubuntu) | TBD |
+| Docker | Container Host — CMS Application (Ubuntu) | 172.16.1.5 |
+| Util | Domain-Joined Utility Server (Rocky Linux) | 172.16.1.15 |
 
 ---
 
