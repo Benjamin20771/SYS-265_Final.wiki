@@ -2,7 +2,7 @@
 
 ## Milestone 1
 
-| # | Requirement | Who | Test | Video |
+| # | Requirement | Who | Test | Confirmation |
 |---|-------------|-----|------|-------|
 | 1 | GitHub features set up (Wiki, Issues, Labels, Milestones, Board) |  | Show each feature in the repo |  |
 | 2 | Systems can ping each other and reach the internet |  | Ping 8.8.8.8 from DC1 and WS1 | |
