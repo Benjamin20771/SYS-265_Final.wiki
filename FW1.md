@@ -31,6 +31,8 @@ NAT and LAN allow rules verified
 5. Step Five
 
 Verify that routing is working between LAN and WAN by pinging 8.8.8.8
+
+
 ---
 
 ## Configuration Files
