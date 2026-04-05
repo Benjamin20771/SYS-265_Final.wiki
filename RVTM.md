@@ -4,8 +4,7 @@
 
 | # | Requirement | Who | Test | Confirmation |
 |---|-------------|-----|------|-------|
-| 1 | Redundant AD using DC1 + DC2 — turn off DC1 or DC2 and still manage AD and login via W1, W2, MGMT1 | Jacob | Shut down DC1, log into WS1 with domain account, open ADUC on MGMT1 | [1](https://github.com/user-attachments/assets/f346c90a-dae1-42e9-a205-6a8b61f93632
-) |
+| 1 | Redundant AD using DC1 + DC2 — turn off DC1 or DC2 and still manage AD and login via W1, W2, MGMT1 | Jacob | Shut down DC1, log into WS1 with domain account, open ADUC on MGMT1 | [1](https://github.com/user-attachments/assets/f346c90a-dae1-42e9-a205-6a8b61f93632) |
 
 ## Milestone 2
 
