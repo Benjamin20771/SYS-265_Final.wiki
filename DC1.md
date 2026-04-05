@@ -1,37 +1,36 @@
-# [SYSTEM NAME]
+# [Domain Controller One]
 
 | | |
 |---|---|
-| **Hostname** | |
-| **OS** | |
-| **IP Address** | |
-| **Role** | |
-| **Responsible** | |
+| **Hostname** | DC1-Duck |
+| **OS** | Server 2019 Core |
+| **IP Address** | 172.16.1.12 |
+| **Role** | ADDS |
+
 
 ---
 
 ## Build Steps
 
 1. Step one
-2. Step two
-3. Step three
+Ran Windows_Setup.ps1
+
+
 
 ---
 
 ## Configuration Files
 
-| File | Location in Repo |
-|------|-----------------|
-| filename | [link](link) |
+N/A
 
 ---
 
 ## Verification
 
-How you confirmed this system is working correctly.
+<img width="1214" height="637" alt="image" src="https://github.com/user-attachments/assets/6bfcef85-9a63-4f66-a840-be42943be98e" />
+Shows that DC1 is on the goose.local domain
 
-**RVTM**: [Requirement #](RVTM)
 
 ---
 
-*Last updated: Milestone X*
+*Last updated: Milestone 1*
