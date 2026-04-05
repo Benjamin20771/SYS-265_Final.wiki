@@ -2,20 +2,20 @@
 
 ## Milestone 1
 
-| # | Requirement | Who | Test | Video |
+| # | Requirement | Who | Test | Confirmation |
 |---|-------------|-----|------|-------|
 | 1 | Redundant AD using DC1 + DC2 — turn off DC1 or DC2 and still manage AD and login via W1, W2, MGMT1 | | Shut down DC1, log into WS1 with domain account, open ADUC on MGMT1 | [link]() |
 
 ## Milestone 2
 
-| # | Requirement | Who | Test | Video |
+| # | Requirement | Who | Test | Confirmation |
 |---|-------------|-----|------|-------|
 | 2 | DHCP1 and DHCP2 provide redundant DHCP — turn off DHCP1 or 2 and run ipconfig /release and /renew from W1 | | Shut down DHCP1, run `ipconfig /release` and `/renew` on W1, confirm lease | [link]() |
 | 3 | MGMT2 is an Ansible controller that can control the entire domain except workstations and firewall — run interactive commands against all systems | | Run `ansible all -m ping`, then run an ad-hoc command against all managed hosts | [link]() |
 
 ## Milestone 3
 
-| # | Requirement | Who | Test | Video |
+| # | Requirement | Who | Test | Confirmation|
 |---|-------------|-----|------|-------|
 | 4 | Deploy an application not covered in class to Util using an Ansible playbook | | Run playbook, show application installed and running on Util | [link]() |
 | 5 | Join all Windows systems and at least one Linux system to duck.local | | Run `Get-ADComputer -Filter *` on DC1, confirm all systems listed | [link]() |
