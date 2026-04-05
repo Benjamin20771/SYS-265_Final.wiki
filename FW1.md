@@ -13,18 +13,23 @@
 ## Build Steps
 
 1. Step one
+
 Configured WAN interface on 10.0.17.175 network with a Upstream Gateway of 10.0.17.2
 
 2. Step two
+
 Configured LAN interface at 172.16.1.2
 
 3. Step three
+
 Disable block bogon networks and block private networks
 
 4. Step four
+
 NAT and LAN allow rules verified
 
 5. Step Five
+
 Verify that routing is working between LAN and WAN by pinging 8.8.8.8
 ---
 
