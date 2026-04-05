@@ -1,37 +1,34 @@
-# [SYSTEM NAME]
+# [Management]
 
 | | |
 |---|---|
-| **Hostname** | |
-| **OS** | |
-| **IP Address** | |
-| **Role** | |
-| **Responsible** | |
+| **Hostname** | MGMT01-DUCK |
+| **OS** | Server 2019 GUI |
+| **IP Address** | 172.16.1.14 |
+| **Role** | Management for ADDS 1 and 2 |
+
 
 ---
 
 ## Build Steps
 
 1. Step one
-2. Step two
-3. Step three
+
+Ran Windows_Setup.ps1
 
 ---
 
 ## Configuration Files
 
-| File | Location in Repo |
-|------|-----------------|
-| filename | [link](link) |
+N/A
 
 ---
 
 ## Verification
 
-How you confirmed this system is working correctly.
-
-**RVTM**: [Requirement #](RVTM)
+<img width="2879" height="1717" alt="image" src="https://github.com/user-attachments/assets/73ff0cae-bddd-41f0-8e42-11c4112a29c6" />
+This shows that MGMT01-DUCK can manage DC1-DUCK and DC02-DUCK
 
 ---
 
-*Last updated: Milestone X*
+*Last updated: Milestone 1*
