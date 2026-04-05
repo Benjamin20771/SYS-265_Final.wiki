@@ -1,37 +1,42 @@
-# [SYSTEM NAME]
+# [Domain Controller Two]
 
 | | |
 |---|---|
-| **Hostname** | |
-| **OS** | |
-| **IP Address** | |
-| **Role** | |
-| **Responsible** | |
+| **Hostname** | DC02-Duck |
+| **OS** | Server 2019 Core |
+| **IP Address** | 172.16.1.13 |
+| **Role** | Backup ADDS |
+
 
 ---
 
 ## Build Steps
 
 1. Step one
+
+Ran sysprep manually to fix the cloned SID issue
+
 2. Step two
-3. Step three
+Ran Windows_Setup.ps1
+
+
+
+
 
 ---
 
 ## Configuration Files
 
-| File | Location in Repo |
-|------|-----------------|
-| filename | [link](link) |
+N/A
 
 ---
 
 ## Verification
 
-How you confirmed this system is working correctly.
+<img width="1206" height="625" alt="image" src="https://github.com/user-attachments/assets/66af0e31-2bbf-4fff-805e-ed0c2cc9898e" />
+Shows that DC02 is on the goose.local domain
 
-**RVTM**: [Requirement #](RVTM)
 
 ---
 
-*Last updated: Milestone X*
+*Last updated: Milestone 1*
