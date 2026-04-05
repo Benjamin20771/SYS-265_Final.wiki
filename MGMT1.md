@@ -26,7 +26,7 @@ N/A
 
 ## Verification
 
-<img width="2879" height="1717" alt="image" src="https://github.com/user-attachments/assets/73ff0cae-bddd-41f0-8e42-11c4112a29c6" />
+<img width="1440" height="859" alt="image" src="https://github.com/user-attachments/assets/73ff0cae-bddd-41f0-8e42-11c4112a29c6" />
 This shows that MGMT01-DUCK can manage DC1-DUCK and DC02-DUCK
 
 ---
