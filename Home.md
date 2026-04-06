@@ -2,7 +2,7 @@
 
 **SYS-265 Final Project** | Champlain College  
 **Team**: Benjamin, Thomas, Jacob  
-**Domain**: `duck.local`  
+**Domain**: `goose.local`  
 **Network**: `172.16.1.0/24`
 
 ---
