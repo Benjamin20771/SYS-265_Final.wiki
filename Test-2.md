@@ -29,7 +29,7 @@ ipconfig /renew
 3. Verify W1-duck receives a valid IP address from DHCP2-duck 🦆
 4. Run `ipconfig /all` and confirm the DHCP server listed is DHCP2-duck
 
-### [Test 2 — DHCP2-duck Offline](https://github.com/user-attachments/assets/55188cb4-50e6-4018-821f-f456ee2263bf) 🦆
+### [Test 2 — DHCP2-duck Offline](https://github.com/user-attachments/assets/eef94656-fcc2-4296-b9a1-62f140f1fb42) 🦆
 
 
 
