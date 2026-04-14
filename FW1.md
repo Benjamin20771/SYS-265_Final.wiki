@@ -1,53 +1,57 @@
-# [Firewall]
+# fw01-duck — pfSense Firewall / Default Gateway
 
-| | |
+## Overview
+
+| Field | Value |
 |---|---|
-| **Hostname** | fw01-duck |
-| **OS** | pfSense 2.7.2|
-| **IP Addresses** | WAN 10.0.17.175/24 UG 10.0.17.2 LAN 172.16.1.2/24 | 
-| **Role** | Firewall |
-| **Responsible** | Being a Gateway |
+| Hostname | fw01-duck |
+| Role | pfSense Firewall / Default Gateway |
+| OS | pfSense CE |
+| Version | 2.7.2-RELEASE (FreeBSD 14.0-CURRENT amd64) |
+| WAN IP | 10.0.17.175 |
+| LAN IP | 172.16.1.2/24 |
+| Domain | goose.local |
 
 ---
 
-## Build Steps
+## Network Interfaces
 
-1. Step one
-
-Configured WAN interface on 10.0.17.175 network with a Upstream Gateway of 10.0.17.2
-
-2. Step two
-
-Configured LAN interface at 172.16.1.2
-
-3. Step three
-
-Disable block bogon networks and block private networks
-
-4. Step four
-
-NAT and LAN allow rules verified
-
-5. Step Five
-
-Verify that routing is working between LAN and WAN by pinging 8.8.8.8
-
+| Interface | IP Address | Notes |
+|---|---|---|
+| WAN (em0) | 10.0.17.175 | Upstream network 10.0.17.0/24, gateway 10.0.17.2 |
+| LAN (em1) | 172.16.1.2/24 | Default gateway for all LAN hosts |
 
 ---
 
-## Configuration Files
+## Configuration Steps
 
-N/A
+### WAN Interface
+- Assigned WAN to the 10.0.17.0/24 upstream network
+- Fixed gateway set to `10.0.17.2`
+- Disabled "Block bogon networks"
+- Disabled "Block private networks" (required for lab routing)
+
+### LAN Interface
+- Assigned static IP `172.16.1.2/24`
+- Serves as the default gateway for all machines on the `goose.local` LAN
+
+### NAT & Firewall Rules
+- NAT configured for LAN-to-WAN outbound traffic
+- LAN allow rule verified to permit traffic from `172.16.1.0/24` to any destination
+- Routing confirmed working between LAN and WAN segments
 
 ---
 
 ## Verification
 
-
-<img width="1426" height="569" alt="image" src="https://github.com/user-attachments/assets/d21a30c1-c22d-4b0c-b9e2-c57b9995d6f8" />
-
-Ping from FW01-duck to 8.8.8.8
+- Confirmed LAN hosts can reach WAN via `ping` through the firewall
+- Confirmed routing between 172.16.1.0/24 and 10.0.17.0/24 is functional
 
 ---
 
-*Last updated: Milestone 1*
+## Related Pages
+
+- [DC1](DC1)
+- [DC2](DC2)
+- [DHCP1](DHCP1)
+- [DHCP2](DHCP2)
