@@ -14,7 +14,7 @@
 | 8 | GPO — W1 and W2 can remote desktop between one another | ❌ | RDP from W1 to W2 successfully | ❌ |
 | 9 | GPO — corporate wallpaper applied to W1, W2, and MGMT1 | ❌ | Run `gpupdate /force` on all three, show wallpaper applied | ❌ |
 | 10 | GPO — move W1 and W2 user profiles and home directories to a DFS share | ❌ | Log into W1 as domain user, confirm profile path and home dir point to DFS | ❌ |
-| 11 | Use Ansible to install an apt package | ❌ | Run playbook, confirm with `dpkg -l` | ❌ |
-| 12 | Use Ansible to install a yum package | ❌ | Run playbook, confirm with `rpm -q <package>` | ❌ |
-| 13 | Use Ansible to add a new Linux local user (SSH or password) |❌| Run playbook, confirm with `id <username>` | ❌ |
-| 14 | Use Ansible to add a new Windows domain user | ❌ | Run playbook, confirm with `Get-ADUser` | ❌ |
+| 11 | Use Ansible to install an apt package | ✅ | Run playbook, confirm with `dpkg -l` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-11#test-1--run-the-playbook-) |
+| 12 | Use Ansible to install a yum package | ✅ | Run playbook, confirm with `rpm -q <package>` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-12#test-1--run-the-playbook-) |
+| 13 | Use Ansible to add a new Linux local user (SSH or password) |✅| Run playbook, confirm with `id <username>` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-13) |
+| 14 | Use Ansible to add a new Windows domain user | ✅ | Run playbook, confirm with `Get-ADUser` | [1] (https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-14)|
