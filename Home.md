@@ -37,11 +37,11 @@ The documentation evolves with each milestone — pages are considered finalized
 | [FW1](FW1)               | pfSense Firewall / Default Gateway            | 172.16.1.2/24  |
 | [DC1](DC1)               | Primary Domain Controller (ADDS + DNS)        | 172.16.1.12/24 |
 | [DC2](DC2)               | Redundant Domain Controller (ADDS + DNS)      | 172.16.1.13/24 |
-| [MGMT1](MGMT1)           | Management Server (Server 2019 GUI, RSAT)     | 172.16.1.14/24 |
+| [MGMT1](MGMT1)           | Management Server (Server 2022 GUI, RSAT)     | 172.16.1.14/24 |
 | [DFS1](DFS1)             | DFS Namespace Server (roaming profiles)       | 172.16.1.16/24 |
 | [DFS2](DFS2)             | DFS Replication Target                        | 172.16.1.17/24 |
-| [WS1](WS1)               | Domain Workstation (Windows 10)               | DHCP           |
-| [WS2](WS2)               | Domain Workstation (Windows 10)               | DHCP           |
+| [WS1](WS1)               | Domain Workstation (Windows 11)               | DHCP           |
+| [WS2](WS2)               | Domain Workstation (Windows 11)               | DHCP           |
 | [DHCP1](DHCP1)           | Primary DHCP Server (Ubuntu)                  | 172.16.1.10/24 |
 | [DHCP2](DHCP2)           | Failover DHCP Server (Ubuntu)                 | 172.16.1.11/24 |
 | [MGMT2](MGMT2)           | Ansible Controller (Ubuntu)                   | 172.16.1.20/24 |
