@@ -29,7 +29,10 @@ ipconfig /renew
 3. Verify W1-duck receives a valid IP address from DHCP2-duck 🦆
 4. Run `ipconfig /all` and confirm the DHCP server listed is DHCP2-duck
 
-### Test 2 — DHCP2-duck Offline 🦆
+### [Test 2 — DHCP2-duck Offline](https://github.com/user-attachments/assets/55188cb4-50e6-4018-821f-f456ee2263bf) 🦆
+
+
+
 1. Bring DHCP1-duck back online 🦆, then shut down DHCP2-duck
 2. On W1-duck, open Command Prompt and run:
 ```cmd
