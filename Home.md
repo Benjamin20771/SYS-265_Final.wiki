@@ -19,7 +19,7 @@ The documentation evolves with each milestone — pages are considered finalized
 
 ### Requirements & Testing
 - **[RVTM — Requirements Verification Traceability Matrix](RVTM)**  
-  All 14 requirements, responsible team member, test procedure, and link to validation recording.
+  All 14 requirements, test procedure, Progression, and link to validation recording.
 
 ### Milestone Journals
 - [Milestone 1 — Foundation](Milestone-1)
@@ -32,21 +32,21 @@ The documentation evolves with each milestone — pages are considered finalized
 
 ### Final Project VMs:
 
-| Page | Role | IP |
-|------|------|----|
-| [FW1](FW1) | pfSense Firewall / Default Gateway | 172.16.1.2 |
-| [DC1](DC1) | Primary Domain Controller (ADDS + DNS) | 172.16.1.12 |
-| [DC2](DC2) | Redundant Domain Controller (ADDS + DNS) | 172.16.1.13 |
-| [MGMT1](MGMT1) | Management Server (Server 2019 GUI, RSAT) | 172.16.1.14 |
-| DFS1 | DFS Namespace Server (roaming profiles) | TBD |
-| DFS2 | DFS Replication Target | TBD |
-| [WS1](WS1) | Domain Workstation (Windows 10) | DHCP |
-| [WS2](WS2) | Domain Workstation (Windows 10) | DHCP |
-| DHCP1 | Primary DHCP Server (Rocky Linux) | 172.16.1.10 |
-| DHCP2 | Failover DHCP Server (Rocky Linux) | 172.16.1.11 |
-| MGMT2 | Ansible Controller (Ubuntu) | TBD |
-| Docker | Container Host — CMS Application (Ubuntu) | 172.16.1.5 |
-| Util | Domain-Joined Utility Server (Rocky Linux) | 172.16.1.15 |
+| Page                     | Role                                          | IP             |
+|--------------------------|-----------------------------------------------|----------------|
+| [FW1](FW1)               | pfSense Firewall / Default Gateway            | 172.16.1.2/24  |
+| [DC1](DC1)               | Primary Domain Controller (ADDS + DNS)        | 172.16.1.12/24 |
+| [DC2](DC2)               | Redundant Domain Controller (ADDS + DNS)      | 172.16.1.13/24 |
+| [MGMT1](MGMT1)           | Management Server (Server 2019 GUI, RSAT)     | 172.16.1.14/24 |
+| [DFS1](DFS1)             | DFS Namespace Server (roaming profiles)       | 172.16.1.16/24 |
+| [DFS2](DFS2)             | DFS Replication Target                        | 172.16.1.17/24 |
+| [WS1](WS1)               | Domain Workstation (Windows 10)               | DHCP           |
+| [WS2](WS2)               | Domain Workstation (Windows 10)               | DHCP           |
+| [DHCP1](DHCP2)           | Primary DHCP Server (Rocky Linux)             | 172.16.1.10/24 |
+| [DHCP2](DHCP2)           | Failover DHCP Server (Rocky Linux)            | 172.16.1.11/24 |
+| [MGMT2](MGMT2)           | Ansible Controller (Ubuntu)                   | 172.16.1.20/24 |
+| [Docker](Docker)         | Container Host — CMS Application (Ubuntu)     | 172.16.1.5/24  |
+| [Util](Util)             | Domain-Joined Utility Server (Rocky Linux)    | 172.16.1.15/24 |
 
 ---
 
@@ -86,4 +86,6 @@ Full test procedures → **[RVTM](RVTM)**
 
 ---
 
-*Duck, Duck, Goose — Benjamin, Thomas, Jacob*
+<img width="1070" height="443" alt="DuckDuckGooseProject" src="https://github.com/user-attachments/assets/f0c295e0-304a-4986-a7f5-d5bdf86923cb" />
+
+
