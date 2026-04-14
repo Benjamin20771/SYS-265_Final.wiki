@@ -10,7 +10,7 @@
 | OS Version | 10.0.20348 |
 | IP Address | 172.16.1.17/24 |
 | Gateway | 172.16.1.2 |
-| DNS | 172.16.1.13 |
+| DNS | 172.16.1.12, 172.16.1.13 |
 | Domain | goose.local |
 
 ---
