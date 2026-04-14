@@ -16,14 +16,14 @@ MGMT2-duck serves as the Ansible controller for the `goose.local` domain, capabl
 
 ## Validation Steps
 
-### Test 1 — Connectivity Check 🦆
+### [Test 1 — Connectivity Check](https://github.com/user-attachments/assets/57c8513e-8e9a-4abd-91bc-c071a33574c8)🦆
 Run a ping against all managed hosts to confirm Ansible can reach them:
 ```bash
 ansible linux -m ping ; ansible windows -m win_ping
 ```
 Verify every host returns `SUCCESS` with `"ping": "pong"`
 
-### Test 2 — Ad Hoc Disk Space Check 🦆
+### [Test 2 — Ad Hoc Disk Space Check](https://github.com/user-attachments/assets/75c87b77-6ff2-4c85-996b-8ba4f5f56dde)🦆
 Run an interactive disk space check across all managed hosts and scroll through the output:
 ```bash
 { ansible linux -m shell -a "df -h" ; ansible windows -m win_shell -a "Get-PSDrive C"; } | less
