@@ -17,7 +17,7 @@
 ### Connection Type
 | Line | Meaning |
 |---|---|
-| `———` solid grey🩶 `<->` | Network path (bidirectional) |
+| `———` solid black⬛ `<->` | Network path (bidirectional) |
 | `- - -` green🟩 `-->` | MGMT1 remote admin via RSAT |
 | `- - -` blue🟦 `-->` | Active Directory control |
 | `- - -` amber🟧 `-->` | Ansible automation |
