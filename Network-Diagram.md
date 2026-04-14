@@ -1,4 +1,4 @@
-<img width="808" height="407" alt="Image" src="https://github.com/user-attachments/assets/8d8167c1-df73-43e2-9d1a-ce60617cf8d9" />
+<img width="737" height="470" alt="Image" src="https://github.com/user-attachments/assets/2364749b-f379-4f5c-9554-ad0f4aedb92b" />
 
 ## Legend
 
