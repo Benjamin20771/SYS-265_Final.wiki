@@ -17,11 +17,7 @@ This environment uses two Domain Controllers (DC1-duck and DC2-duck) to provide 
 ## Validation Steps
 
 
-
-
-
-
-### [Test 1 — DC1-duck Offline](https://github.com/user-attachments/assets/bafbb3ed-b13e-4398-8d08-1d380d3d2d30) 🦆
+### [Test 1 — DC1-duck Offline](https://github.com/user-attachments/assets/b3c35cf7-d89e-4cd8-b6da-9d4fe17a3201) 🦆
 1. Shut down DC1-duck 🦆
 2. Log into W1-duck, W2-duck, and MGMT1-duck with a `goose.local` domain account
 3. Verify successful login on all three machines
