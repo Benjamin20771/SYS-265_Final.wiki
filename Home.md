@@ -42,7 +42,7 @@ The documentation evolves with each milestone — pages are considered finalized
 | [DFS2](DFS2)             | DFS Replication Target                        | 172.16.1.17/24 |
 | [WS1](WS1)               | Domain Workstation (Windows 10)               | DHCP           |
 | [WS2](WS2)               | Domain Workstation (Windows 10)               | DHCP           |
-| [DHCP1](DHCP2)           | Primary DHCP Server (Ubuntu)                  | 172.16.1.10/24 |
+| [DHCP1](DHCP1)           | Primary DHCP Server (Ubuntu)                  | 172.16.1.10/24 |
 | [DHCP2](DHCP2)           | Failover DHCP Server (Ubuntu)                 | 172.16.1.11/24 |
 | [MGMT2](MGMT2)           | Ansible Controller (Ubuntu)                   | 172.16.1.20/24 |
 | [Docker](Docker)         | Container Host — CMS Application (Ubuntu)     | 172.16.1.5/24  |
