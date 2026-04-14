@@ -17,4 +17,4 @@
 | 11 | Use Ansible to install an apt package | ✅ | Run playbook, confirm with `dpkg -l` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-11#test-1--run-the-playbook-) |
 | 12 | Use Ansible to install a yum package | ✅ | Run playbook, confirm with `rpm -q <package>` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-12#test-1--run-the-playbook-) |
 | 13 | Use Ansible to add a new Linux local user (SSH or password) |✅| Run playbook, confirm with `id <username>` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-13) |
-| 14 | Use Ansible to add a new Windows domain user | ✅ | Run playbook, confirm with `Get-ADUser` | [1] (https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-14)|
+| 14 | Use Ansible to add a new Windows domain user | ✅ | Run playbook, confirm with `Get-ADUser` | [1](https://github.com/Benjamin20771/SYS-265_Final/wiki/Test-14)|
