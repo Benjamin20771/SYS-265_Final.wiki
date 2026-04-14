@@ -16,7 +16,10 @@ This environment uses two DHCP servers (DHCP1-duck and DHCP2-duck) to provide re
 
 ## Validation Steps
 
-### Test 1 — DHCP1-duck Offline 🦆
+### [Test 1 — DHCP1-duck Offline](https://github.com/user-attachments/assets/55188cb4-50e6-4018-821f-f456ee2263bf) 🦆
+
+
+
 1. Shut down DHCP1-duck 🦆
 2. On W1-duck, open Command Prompt and run:
 ```cmd
