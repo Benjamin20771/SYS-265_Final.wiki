@@ -547,6 +547,9 @@ Updated the Project Board to reflect current task statuses, moving items across 
 
 Made the Project Board public — it was previously set to private, meaning only team members could view progress. Setting it to public allows the board to be linked and viewed by anyone, including the professor.
 
+Added Milestone one fixes to the project board. 
+
+
 **Verification**: Project Board is publicly accessible at https://github.com/users/Benjamin20771/projects/3
 
 *Duck, Duck, Goose — Benjamin, Thomas, Jacob*
