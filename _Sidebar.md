@@ -1,4 +1,5 @@
 ## 🦆 [Home](Home)
+## 🐣 [Network Diagram](Network-Diagram)
 ## 🐥 [Devices](https://github.com/Benjamin20771/SYS-265_Final/wiki#final-project-vms)
 ## 🪿 [RVTM](RVTM)
 ## 🦢 [Project Board](https://github.com/users/Benjamin20771/projects/3)
