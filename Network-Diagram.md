@@ -1,4 +1,5 @@
-<img width="1424" height="814" alt="Image" src="https://github.com/user-attachments/assets/39419242-930b-4be2-8cae-5ec98531cafd" />
+<img width="712" height="407" alt="Image" src="https://github.com/user-attachments/assets/39419242-930b-4be2-8cae-5ec98531cafd" />
+
 ## Legend
 
 ### Machine Type
