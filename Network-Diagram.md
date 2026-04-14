@@ -1,4 +1,4 @@
-<img width="805" height="407" alt="Image" src="https://github.com/user-attachments/assets/29d899fc-2a02-4097-96df-d2933214eee3" />
+<img width="808" height="407" alt="Image" src="https://github.com/user-attachments/assets/8d8167c1-df73-43e2-9d1a-ce60617cf8d9" />
 
 ## Legend
 
@@ -14,6 +14,7 @@
 | 🟩 Teal | Ubuntu Linux |
 | 🟩 Light Green | Workstation |
 
+
 ### Connection Type
 | Line | Meaning |
 |---|---|
@@ -21,3 +22,4 @@
 | `- - -` green🟩 `-->` | MGMT1 remote admin via RSAT |
 | `- - -` blue🟦 `-->` | Active Directory control |
 | `- - -` amber🟧 `-->` | Ansible automation |
+| `- - -` pink🟥 `-->` | DHCP lease |
