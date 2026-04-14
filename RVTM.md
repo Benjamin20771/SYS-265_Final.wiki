@@ -4,7 +4,7 @@
 |---|----------------------------------------------------------------------------------------------------|-----------------|------|-------|
 | 1 | Redundant AD using DC1 + DC2 — turn off DC1 or DC2 and still manage AD and login via W1, W2, MGMT1 | ✅              | Shut down DC1, log into WS1 with domain account, open ADUC on MGMT1 | [1](https://github.com/user-attachments/assets/f346c90a-dae1-42e9-a205-6a8b61f93632) [2](https://github.com/user-attachments/assets/1da32f2a-84b8-4e1f-a602-ee9743c3244e) |
 | 🦆 |  🦆 🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 🦆🦆   |  🦆 🦆🦆 🦆  |  🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 |  🦆🦆 🦆🦆 |
-| 2 | DHCP1 and DHCP2 provide redundant DHCP — turn off DHCP1 or 2 and run ipconfig /release and /renew from W1 | ❌ | Shut down DHCP1, run `ipconfig /release` and `/renew` on W1, confirm lease | ❌ |
+| 2 | DHCP1 and DHCP2 provide redundant DHCP — turn off DHCP1 or 2 and run ipconfig /release and /renew from W1 | ✅   | Shut down DHCP1, run `ipconfig /release` and `/renew` on W1, confirm lease | [1](https://github.com/user-attachments/assets/287c7253-efd8-41ed-a1bc-41079570b789) [2](https://github.com/user-attachments/assets/d65e321c-4fb9-4c52-889a-616ea312d4a9) |
 | 3 | MGMT2 is an Ansible controller that can control the entire domain except workstations and firewall — run interactive commands against all systems | ❌ | Run `ansible all -m ping`, then run an ad-hoc command against all managed hosts | ❌ |
 | 🦆 |  🦆 🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 🦆🦆   |  🦆 🦆🦆 🦆  |  🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆🦆 🦆 🦆 🦆 |  🦆🦆 🦆🦆 |
 | 4 | Deploy an application not covered in class to Util using an Ansible playbook | ❌ | Run playbook, show application installed and running on Util | ❌ |
