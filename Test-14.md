@@ -14,7 +14,7 @@ This test validates Requirement 14 — using Ansible to create a new domain user
 
 ## Validation Steps
 
-### [Test 1 — Run the Playbook 🦆]()
+### [Test 1 — Run the Playbook 🦆]
 1. On MGMT02-duck, run the Windows domain user playbook 🦆
 2. Confirm the task completes with no failures:
    ```bash
@@ -29,3 +29,4 @@ This test validates Requirement 14 — using Ansible to create a new domain user
 
 ## Expected Result 🦆🦆🪿
 DC1-duck confirms `ansibleuser` exists in Active Directory under `goose.local` with the correct attributes, proving successful Ansible-driven Windows domain user creation from a Linux controller. 🦆🦆🪿
+<img width="1658" height="280" alt="image" src="https://github.com/user-attachments/assets/d2c14f82-1c5d-44bf-9c67-5a02ec994f0e" />
