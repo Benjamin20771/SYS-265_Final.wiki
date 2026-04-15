@@ -13,7 +13,7 @@ This test validates Requirement 11 — using Ansible to install an apt package a
 
 ## Validation Steps
 
-### [Test 1 — Run the Playbook 🦆](<img width="1336" height="510" alt="image" src="https://github.com/user-attachments/assets/123badf9-6a1c-4b2b-bb0f-397c10f3a034" />)
+### [Test 1 — Run the Playbook 🦆]
 
 1. On MGMT02-duck, run the apt package playbook 🦆
 2. Confirm all four nodes return `ok` or `changed` — no failures
@@ -29,3 +29,4 @@ This test validates Requirement 11 — using Ansible to install an apt package a
 
 ## Expected Result 🦆🦆🪿
 All four Linux nodes (`DHCP1`, `DHCP2`, `Util`, `Docker`) report `htop` as installed, confirming successful Ansible apt package deployment across the `goose.local` Linux infrastructure. 🦆🦆🪿
+<img width="1336" height="510" alt="image" src="https://github.com/user-attachments/assets/123badf9-6a1c-4b2b-bb0f-397c10f3a034" />
