@@ -28,3 +28,4 @@ This test validates Requirement 13 — using Ansible to create a new local user 
 
 ## Expected Result 🦆🦆🪿
 All four Linux nodes (`DHCP1`, `DHCP2`, `Util`, `Docker`) confirm `ansibleuser` exists with a valid UID, home directory, and bash shell, proving successful Ansible-driven user creation across the `goose.local` Linux infrastructure. 🦆🦆🪿
+<img width="1344" height="510" alt="image" src="https://github.com/user-attachments/assets/0e6c5c2c-b6bf-48be-8fd1-6cf78177d02a" />
