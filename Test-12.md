@@ -13,7 +13,7 @@ This test validates Requirement 12 — using Ansible to install a package via a 
 
 ## Validation Steps
 
-### [Test 1 — Run the Playbook 🦆]()
+### [Test 1 — Run the Playbook 🦆]
 1. On MGMT02-duck, run the yum package playbook 🦆
 2. Confirm the task completes with no failures:
    ```bash
@@ -28,3 +28,4 @@ This test validates Requirement 12 — using Ansible to install a package via a 
 
 ## Expected Result 🦆🦆🪿
 DHCP1-duck reports `curl` as successfully installed via the Ansible playbook, confirming yum-style package management through Ansible works in the `goose.local` environment. 🦆🦆🪿
+<img width="1334" height="310" alt="image" src="https://github.com/user-attachments/assets/8dd5c1e9-e9f5-4d30-bebc-46067eaac561" />
