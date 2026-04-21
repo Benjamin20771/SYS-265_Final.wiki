@@ -24,7 +24,7 @@ The documentation evolves with each milestone — pages are considered finalized
 ### Milestone Journals
 - [Milestone 1 — Foundation](Milestone-1)
 - [Milestone 2 — Services & Automation](Milestone-2)
-- Milestone 3 — Final Delivery *(not started)*
+- [Milestone 3 — Final Delivery](Milestone-3)
 
 ---
 
