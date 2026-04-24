@@ -381,7 +381,7 @@ Updated the network diagram on the wiki to reflect infrastructure changes that o
 
 ## Milestone 3 Demonstration
 
-**Recording**: Completed ❌
+**Recording**: Completed ✅
 
 
 
